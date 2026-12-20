@@ -5,6 +5,7 @@ A project repository for nestedifstatement2.
 ## Project Structure
 
 - `LICENSE`
+- `README.md`
 - `furry/`
 - `fury/`
 - `nestedifstatement2/`
